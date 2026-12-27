@@ -1,0 +1,11 @@
+TRAINING LOG - GitHub Pages PWA
+
+BELANGRIJK: Deze publicatieversie bevat GEEN vooraf ingevulde trainingsgegevens en GEEN ingebouwd origineel Excel-bestand. De functie om het oorspronkelijke Excel-bestand bij te werken werkt daardoor niet. Bewaar je vorige HTML en Excel-back-ups veilig.
+
+1. Maak op GitHub een nieuwe PUBLIC repository, bijvoorbeeld training-log-app.
+2. Upload alle bestanden uit dit ZIP-bestand in de hoofdmap (niet het ZIP-bestand zelf).
+3. Ga naar Settings > Pages > Build and deployment > Deploy from a branch > main / (root) > Save.
+4. Open https://JOUW-GITHUB-NAAM.github.io/training-log-app/ op iPhone/iPad in Safari.
+5. Deel > Zet op beginscherm.
+
+LET OP: GitHub Pages is publiek. Upload GEEN persoonlijke back-ups, Garmin-sleutels of medische informatie. Deze PWA bewaart invoer lokaal per apparaat en synchroniseert nog NIET tussen apparaten. Garmin synchronisatie via de lokale Mac werkt niet vanuit deze website.
